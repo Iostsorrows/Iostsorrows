@@ -8,10 +8,14 @@
 
 
 
-<p align="center">
-  <a href="https://foxhyeok.straw.page">sp</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://donooootinteract.straw.page">dni</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://lostsorrows.atabook.org/">新book</a> &nbsp;&nbsp;&nbsp;
+<table align="center">
+  <tr>
+    <td align="center" width="120"><a href="https://foxhyeok.straw.page">sp</a></td>
+    <td align="center" width="120"><a href="https://donooootinteract.straw.page">dni</a></td>
+    <td align="center" width="120"><a href="https://lostsorrows.atabook.org/">新book</a></td>
+  </tr>
+</table>
+
 
 
 
