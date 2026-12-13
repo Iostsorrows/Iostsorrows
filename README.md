@@ -15,6 +15,14 @@
     <td align="center" width="120"><a href="https://lostsorrows.atabook.org/">新book</a></td>
   </tr>
 </table>
+<img width="1254" height="376" alt="29010" src="https://github.com/user-attachments/assets/68cc448d-fd0d-461b-9d62-610d983488f0" />
+<table align="center">
+  <tr>
+    <td align="center" width="120"><a href="https://en.pronouns.page/@vaIerian">prns</a></td>
+    <td align="center" width="120"><a href="https://discord.com/users/1213185098497794070">dc</a></td>
+  </tr>
+</table>
+
 
 
 
