@@ -16,3 +16,5 @@
   </tr>
 </table>
 <img width="1254" height="376" alt="29010" src="https://github.com/user-attachments/assets/68cc448d-fd0d-461b-9d62-610d983488f0" />
+<p align="center"><a href="https://en.pronouns.page/@vaIerian">prns.page</a>
+
