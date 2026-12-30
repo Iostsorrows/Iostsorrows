@@ -37,7 +37,7 @@
     
    <details>
 <summary>♡</summary>
-i go by he/they only. i do not like she/her being used on me not it/its. i'll let it slide the first time if you use any of those pronouns on me, but if you continue to purposely use it on me to provoke a reaction or just simply "ragebait" me, i will block you.
+i go by he/they only. i do not like she/her being used on me as well as it/its. i'll let it slide the first time if you use any of those pronouns on me on accident or if it's as a "joke", but if you continue to purposely use it on me to provoke a reaction or just simply "ragebait" me, i will block you.
   </details>
 </div>
 
