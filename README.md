@@ -17,4 +17,28 @@
 </table>
 <img width="1254" height="376" alt="29010" src="https://github.com/user-attachments/assets/68cc448d-fd0d-461b-9d62-610d983488f0" />
 <p align="center"><a href="https://en.pronouns.page/@vaIerian">prns.page</a>
+<div align="center">
+  <details>
+    <summary>♡</summary>
+
+   hi! this is just here in case you don't wanna click on the links above. my name is valerian, val for short, but i also like being called valk or kyrie!
+   </details>
+    </div>
+    
+<div align="center">
+   
+<details>
+    <summary>♡</summary>
+ i am singaporean chinese and my timezone is GMT+8! i can speak a little bit of mandarin but i mostly speak english because i suck at speaking my own language (⁠￣⁠ヘ⁠￣⁠;⁠)
+ </details>
+</div>
+
+<div align="center">
+    
+   <details>
+<summary>♡</summary>
+i go by he/they only. i do not like she/her being used on me not it/its. i'll let it slide the first time if you use any of those pronouns on me, but if you continue to purposely use it on me to provoke a reaction or just simply "ragebait" me, i will block you.
+  </details>
+</div>
+
 
